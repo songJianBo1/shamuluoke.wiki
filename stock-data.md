@@ -1,5 +1,5 @@
-stock data model
-
+## stock data model
+### DB：stock ，collection: 000001 <stockNumber>
 `{
 "_id":"2018-01-01",
 "open":10.0,
